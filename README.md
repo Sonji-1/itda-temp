@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ITDA Local Full-Stack Setup (Vue + Express)
 
 EC2 배포를 염두에 두고, 프론트/백엔드 서버를 분리한 로컬 개발 환경입니다.
@@ -49,3 +50,6 @@ cp frontend/.env.example frontend/.env
 npm run dev:backend
 npm run dev:frontend
 ```
+=======
+# itda-temp
+>>>>>>> 7bc9355f463988a30f5cde8aa64aac2da276c9f3
